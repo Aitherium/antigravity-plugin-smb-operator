@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Aither SMB &amp; Field Operator">
+  <defs>
+    <linearGradient id="shieldBg" x1="80" y1="60" x2="432" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentStroke" x1="96" y1="64" x2="416" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="coreGlow" x1="208" y1="192" x2="304" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer sovereign shield (~10% safe margin on all sides: bounds x=72..440, y=54..458) -->
+  <path
+    d="M256 56 L428 114 V246 C428 348 354 422 256 456 C158 422 84 348 84 246 V114 Z"
+    fill="url(#shieldBg)"
+    stroke="url(#accentStroke)"
+    stroke-width="18"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner subtle rim for crisp contrast on both dark and light themes -->
+  <path
+    d="M256 86 L400 135 V244 C400 330 338 394 256 424 C174 394 112 330 112 244 V135 Z"
+    fill="none"
+    stroke="#38BDF8"
+    stroke-opacity="0.28"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <!-- Local node mesh links -->
+  <g stroke="#2DD4BF" stroke-width="12" stroke-linecap="round">
+    <line x1="256" y1="242" x2="256" y2="150"/>
+    <line x1="256" y1="242" x2="176" y2="292"/>
+    <line x1="256" y1="242" x2="336" y2="292"/>
+    <line x1="256" y1="242" x2="256" y2="356"/>
+  </g>
+
+  <!-- Outer local mesh nodes -->
+  <g fill="#0F172A" stroke="#38BDF8" stroke-width="10">
+    <circle cx="256" cy="144" r="20"/>
+    <circle cx="172" cy="294" r="20"/>
+    <circle cx="340" cy="294" r="20"/>
+    <circle cx="256" cy="362" r="18"/>
+  </g>
+
+  <!-- Central local operator hub -->
+  <circle cx="256" cy="242" r="40" fill="url(#coreGlow)" stroke="#F8FAFC" stroke-width="8"/>
+  <!-- Verification checkmark inside hub -->
+  <path
+    d="M238 242 L251 255 L276 229"
+    fill="none"
+    stroke="#0F172A"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

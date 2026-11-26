@@ -1,0 +1,21 @@
+{
+  "name": "aither-smb-operator",
+  "displayName": "Aither SMB & Field Operator",
+  "version": "1.0.0",
+  "description": "Local-first SMB back-office automation for Order Intake, Lead Response, and Invoice Triage with clickable human-in-the-loop Decision Cards, sovereign zero-trust security, and the Aither Field Partner onboarding toolkit.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Triage this vendor invoice batch locally for duplicate bills and >10% unit price spikes, then export a CPA-ready CSV.",
+    "Parse this inbound customer PO, validate SKUs against our catalog, and raise a Decision Card if the total exceeds our approval threshold.",
+    "Walk me through the 2-hour Aither Field Partner SMB onboarding runbook with Aionyn, awwall zero-trust egress, and live trust proofs."
+  ],
+  "author": {
+    "name": "Aitherium",
+    "url": "https://aitherium.com"
+  },
+  "homepage": "https://aitherium.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aitherium/antigravity-plugin-smb-operator"
+  }
+}
